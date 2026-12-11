@@ -1,6 +1,6 @@
 package com.serilum.currentgamemusictrack.util;
 
-import com.natamus.collective.functions.StringFunctions;
+import com.serilum.collective.functions.StringFunctions;
 import com.serilum.currentgamemusictrack.config.ConfigHandler;
 import com.serilum.currentgamemusictrack.data.Variables;
 import net.minecraft.client.resources.sounds.SoundInstance;

@@ -2,8 +2,8 @@ package com.serilum.currentgamemusictrack.events;
 
 import com.mojang.blaze3d.platform.Window;
 import org.joml.Matrix3x2fStack;
-import com.natamus.collective.functions.ColourFunctions;
-import com.natamus.collective.functions.GUIFunctions;
+import com.serilum.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.GUIFunctions;
 import com.serilum.currentgamemusictrack.config.ConfigHandler;
 import com.serilum.currentgamemusictrack.data.Constants;
 import com.serilum.currentgamemusictrack.data.Variables;

@@ -1,7 +1,7 @@
 package com.serilum.currentgamemusictrack;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.currentgamemusictrack.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.currentgamemusictrack.neoforge.events.NeoForgeGUIEvent;
 import com.serilum.currentgamemusictrack.util.Reference;

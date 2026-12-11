@@ -1,7 +1,7 @@
 package com.serilum.currentgamemusictrack;
 
-import com.natamus.collective.globalcallbacks.CollectiveGuiCallback;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.globalcallbacks.CollectiveGuiCallback;
+import com.serilum.collective.services.Services;
 import com.serilum.currentgamemusictrack.config.ConfigHandler;
 import com.serilum.currentgamemusictrack.events.GUIEvent;
 
