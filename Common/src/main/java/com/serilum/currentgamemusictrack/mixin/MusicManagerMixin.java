@@ -23,12 +23,15 @@ public class MusicManagerMixin {
 			if (sound != null) {
 				Identifier currentMusicRl = sound.getLocation();
 				if (currentMusicRl != Variables.lastMusicIdentifier) {
-					Util.displaySongTitle(currentMusic, currentMusicRl);
+					Util.displaySongTitle(currentMusic, sound);
+				}
+				else {
+					Variables.musicTicksPlayed += 1;
 				}
 			}
 		}
 		else if (Variables.lastMusicIdentifier != null) {
-			Variables.lastMusicIdentifier = null;
+			Util.stopSongTitle();
 		}
 	}
 }

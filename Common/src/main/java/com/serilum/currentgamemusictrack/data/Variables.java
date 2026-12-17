@@ -6,6 +6,11 @@ import net.minecraft.resources.Identifier;
 public class Variables {
 	public static SoundInstance lastPlayedMusic = null;
 	public static Identifier lastMusicIdentifier = null; // .getPath()
+	public static String musicTitle = "";
+	public static String musicArtist = "";
+	public static int musicLengthInSeconds = 0;
+	public static int musicTicksPlayed = 0;
+	public static boolean musicIsPlaying = false;
 
 	public static boolean fadeIn = false;
 	public static boolean fadeOut = false;
