@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "currentgamemusictrack",
-  "version": "2.7",
+  "version": "3.0",
 
   "name": "Current Game Music Track",
   "description": "Shows the title of the game music track that's currently playing when it starts in the GUI.",
@@ -15,7 +15,7 @@
   "license": "All Rights Reserved",
   "icon": "icon.png",
 
-  "environment": "*",
+  "environment": "client",
   "entrypoints": { "main": [ "com.serilum.currentgamemusictrack.ModFabric" ], "client": [ "com.serilum.currentgamemusictrack.ModFabricClient" ], "modmenu": [ "com.serilum.currentgamemusictrack.fabric.config.IntegrateModMenu" ] },
   "mixins": [
     "currentgamemusictrack.mixins.json"
@@ -26,7 +26,7 @@
     "fabric": "*",
     "minecraft": ">=1.20",
     "java": ">=17",
-    "collective": ">=8.57"
+    "collective": ">=9.1"
   },
 
   "custom": {
@@ -44,7 +44,6 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
