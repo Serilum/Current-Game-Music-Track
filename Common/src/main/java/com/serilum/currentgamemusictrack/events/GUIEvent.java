@@ -26,14 +26,11 @@ public class GUIEvent {
 			return;
 		}
 
-		String musicGUIString = "";
-		if (Variables.lastMusicResourceLocation != null) {
-			musicGUIString = "🎵 " + Util.getMusicTitle(Variables.lastMusicResourceLocation) + " 🎵";
-		}
-
-		if (musicGUIString.equals("")) {
+		if (Variables.musicTitle.isEmpty()) {
 			return;
 		}
+
+		String musicGUIString = Util.getMusicGUIText();
 
 		PoseStack poseStack = guiGraphics.pose();
 		poseStack.pushPose();
@@ -64,6 +61,8 @@ public class GUIEvent {
 			titleXCoord = width - titleStringWidth - 5;
 		}
 
+		titleXCoord += ConfigHandler.musicGUIWidthOffset;
+
 		drawText(font, guiGraphics, musicGUIString, titleXCoord, height - ConfigHandler.musicGUIBottomHeightOffset, colour, ConfigHandler.drawTextShadow);
 		
 		poseStack.popPose();
@@ -84,13 +83,16 @@ public class GUIEvent {
 		}
 
 		if (Variables.guiTicksLeft > 0) {
-			Variables.guiTicksLeft -= 1;
+			if (!Util.shouldKeepTitleOnScreen()) {
+				Variables.guiTicksLeft -= 1;
+			}
+
 			Variables.fadeOut = true;
 			return;
 		}
 
 		if (Variables.fadeOut) {
-			if (!ConfigHandler.titleShouldFadeIn) {
+			if (!ConfigHandler.titleShouldFadeOut) {
 				Variables.guiOpacity = 0;
 			}
 			else if (Variables.guiOpacity > 0) {
